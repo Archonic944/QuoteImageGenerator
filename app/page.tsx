@@ -38,19 +38,6 @@ export default function Home() {
         <li>Use real spaces (they work in modern browsers!)</li>
         <li>Optional: Add <code>?theme=ThemeName</code> to use a specific theme</li>
       </ul>
-
-      <h3>Adding Themes:</h3>
-      <p>Place theme folders in <code>assets/themes/[theme-name]/</code> with:</p>
-      <ul>
-        <li><strong>clean.png</strong> - The base image</li>
-        <li><strong>template.png</strong> - Same image with colored boxes:
-          <ul>
-            <li>Green (#01ff01) for quote area</li>
-            <li>Light green (#02ff02) for author area</li>
-          </ul>
-        </li>
-        <li><strong>[font-name].ttf</strong> - Optional custom font</li>
-      </ul>
     </div>
   );
 }
