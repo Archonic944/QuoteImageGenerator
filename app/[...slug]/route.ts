@@ -159,11 +159,12 @@ function drawTextInBox(
   ctx: any,
   text: string,
   box: BoundingBox,
-  fontFamily: string
+  fontFamily: string,
+  color: string = '#ffffff'
 ) {
   const fontSize = calculateFontSize(ctx, text, box.width, box.height, fontFamily);
   ctx.font = `${fontSize}px "${fontFamily}"`;
-  ctx.fillStyle = '#ffffff';
+  ctx.fillStyle = color;
   ctx.textAlign = 'center';
   ctx.textBaseline = 'middle';
 
@@ -250,7 +251,7 @@ export async function GET(
 
     // Draw author if box exists
     if (boxes.author && author) {
-      drawTextInBox(ctx, author, boxes.author, fontFamily);
+      drawTextInBox(ctx, author, boxes.author, fontFamily, '#cccccc');
     }
 
     // Convert canvas to buffer
