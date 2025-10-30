@@ -257,7 +257,7 @@ export async function GET(
     // Convert canvas to buffer
     const buffer = canvas.toBuffer('image/jpeg', { quality: 0.95 });
 
-    return new NextResponse(buffer, {
+    return new NextResponse(new Uint8Array(buffer), {
       headers: {
         'Content-Type': 'image/jpeg',
         'Cache-Control': 'public, max-age=31536000, immutable',
