@@ -19,7 +19,10 @@ interface ThemeBoxes {
 // Parse the URL to extract quote and author
 function parseQuoteUrl(slug: string[], themeName?: string): { quote: string; author: string; theme: string } {
   // Join all slug parts and remove .jpg extension
-  const fullPath = slug.join('/').replace(/\.jpg$/i, '');
+  let fullPath = slug.join('/').replace(/\.jpg$/i, '');
+
+  // Replace underscores with spaces to allow both formats
+  fullPath = fullPath.replace(/_/g, ' ');
 
   // Split by the last dash to separate quote from author
   const lastDashIndex = fullPath.lastIndexOf(' - ');

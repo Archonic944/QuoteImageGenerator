@@ -24,18 +24,18 @@ export default function Home() {
           </a>
         </li>
         <li>
-          <a href="/Be yourself everyone else is already taken - Oscar Wilde.jpg" target="_blank">
-            /Be yourself everyone else is already taken - Oscar Wilde.jpg
+          <a href="/Be_yourself;_everyone_else_is_already_taken_-_Oscar_Wilde.jpg" target="_blank">
+            /Be_yourself;_everyone_else_is_already_taken_-_Oscar_Wilde.jpg
           </a>
         </li>
       </ul>
 
       <h3>URL Format:</h3>
       <ul>
-        <li>Everything before the dash (-) is the quote</li>
+        <li>Everything before the space-dash-space ( - ) is the quote</li>
         <li>Everything after the dash is the author</li>
         <li>End with .jpg</li>
-        <li>Use real spaces (they work in modern browsers!)</li>
+        <li>Use real spaces **or** underscores in place of spaces</li>
         <li>Optional: Add <code>?theme=ThemeName</code> to use a specific theme</li>
       </ul>
     </div>

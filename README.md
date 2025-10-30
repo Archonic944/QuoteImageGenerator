@@ -18,6 +18,7 @@ https://quotebanner.vercel.app/Every dog has its day - Arnold Mueller.jpg
 
 ## URL Format
 
+- Use real spaces or underscores in place of spaces (including before and after the -)
 - Everything before ` - ` (space-dash-space) is the **quote**
 - Everything after ` - ` is the **author**
 - End with `.jpg`
@@ -27,7 +28,7 @@ https://quotebanner.vercel.app/Every dog has its day - Arnold Mueller.jpg
 
 - `/Every dog has its day - Arnold Mueller.jpg`
 - `/The only way to do great work is to love what you do - Steve Jobs.jpg?theme=Theme1`
-- `/Be yourself everyone else is already taken - Oscar Wilde.jpg`
+- `/Be_yourself;_everyone_else_is_already_taken_-_Oscar_Wilde.jpg`
 
 ## Development
 
