@@ -15,7 +15,6 @@ https://yoursite.com/Every dog has its day - Arnold Mueller.jpg
 - Everything before ` - ` (space-dash-space) is the **quote**
 - Everything after ` - ` is the **author**
 - End with `.jpg`
-- Use real spaces (modern browsers handle them perfectly!)
 - Optional: Add `?theme=ThemeName` at the very end of the URL to use a specific theme (defaults to `Theme1`)
 
 ## Examples
