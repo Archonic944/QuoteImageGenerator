@@ -1,4 +1,4 @@
-# Quote Image Generator
+# Quote Image Generator (quotebanner.vercel.app)
 
 Generate beautiful quote images dynamically via URL! Built with Next.js, Canvas, Sharp, and TypeScript.
 
@@ -7,15 +7,21 @@ Generate beautiful quote images dynamically via URL! Built with Next.js, Canvas,
 Simply access the site with your quote and author, and the service generates an image on the fly:
 
 ```
-https://yoursite.com/Every dog has its day - Arnold Mueller.jpg
+https://quotebanner.vercel.app/Every dog has its day - Arnold Mueller.jpg
 ```
+
+**Easily embeddable:** You can embed these anywhere images are accepted. For example, this README:
+
+`<img src="https://quotebanner.vercel.app/Consistency requires you to be as ignorant today as you were a year ago. - Bernard Berenson.jpg">`:
+
+<img src="https://quotebanner.vercel.app/Consistency requires you to be as ignorant today as you were a year ago. - Bernard Berenson.jpg">
 
 ## URL Format
 
 - Everything before ` - ` (space-dash-space) is the **quote**
 - Everything after ` - ` is the **author**
 - End with `.jpg`
-- Optional: Add `?theme=ThemeName` at the very end of the URL to use a specific theme (defaults to `Theme1`)
+- Optional: Add `?theme=ThemeName` at the very end of the URL to use a specific theme (defaults to `Theme1`, which is currently the only theme)
 
 ## Examples
 
